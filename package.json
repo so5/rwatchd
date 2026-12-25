@@ -39,7 +39,7 @@
     "@semantic-release/npm": "^13.1.0",
     "@semantic-release/release-notes-generator": "^14.0.1",
     "@stylistic/eslint-plugin": "^1.8.1",
-    "c8": "^9.1.0",
+    "c8": "^12.0.0",
     "chai": "^4.4.1",
     "eslint": "^9.2.0",
     "eslint-plugin-chai-expect": "^3.0.0",
@@ -57,7 +57,7 @@
     "ajv-keywords": "^5.1.0",
     "debug": "^4.4.3",
     "shlex": "^3.0.0",
-    "ssh-client-wrapper": "^3.1.0",
-    "simple-batch-system": "^2.1.0"
+    "simple-batch-system": "^2.1.0",
+    "ssh-client-wrapper": "^3.1.0"
   }
 }
