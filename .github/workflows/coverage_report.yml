@@ -1,8 +1,8 @@
 name: report coverage data to Coveralls
 on:
   push:
-    tags:
-      - 'v*'
+    branches:
+      - main
 jobs:
   test:
     uses: ./.github/workflows/run_test.yml
